@@ -6,7 +6,7 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.17.1",
-    "ws": "^8.2.3"
+    "ws": "^8.23.0"
   },
   "scripts": {
     "start": "node vdoninja.js",
